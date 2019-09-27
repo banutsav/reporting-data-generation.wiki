@@ -7,4 +7,7 @@ CSV files for daily attendance recorded through biometric devices. Files must no
 `1,2527,RAHUL KUMAR (M-106),NS,,,0:00,0:00,0:00,Absent`<br>
 `2,2528,MANTU KUMAR (M-107),NS,,,0:00,0:00,0:00,Absent`<br>
 
+### Code
+`reporting.py` generates CSV data from a range of data inputs. `viz.py` generates plotly figures - it uses `hr.py` (which generates data for employee attendances) and `production.py` (which generates cost of production data)
+
 
